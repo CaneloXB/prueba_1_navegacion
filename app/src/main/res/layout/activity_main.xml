@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="15dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Primer menú"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+    <Button
+        android:id="@+id/btnMen1XML"
+        android:layout_width="170dp"
+        android:layout_height="100dp"
+        android:text="Emociones"
+        android:layout_marginRight="15dp"
+        android:backgroundTint="#dfaa07"
+        android:background="@drawable/btn_cuadrado" />
+    <Button
+        android:id="@+id/btnOpc2XML"
+        android:layout_width="170dp"
+        android:layout_height="100dp"
+        android:text="Acentos"
+        android:background="@drawable/btn_cuadrado"
+        android:backgroundTint="#df07aa"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+    <Button
+        android:id="@+id/btnOpc3XML"
+        android:layout_width="170dp"
+        android:layout_height="100dp"
+        android:text="Animales"
+        android:layout_marginRight="15dp"
+        android:background="@drawable/btn_cuadrado"
+        android:backgroundTint="#aa07df"/>
+    <Button
+        android:id="@+id/btnOpc4XML"
+        android:layout_width="170dp"
+        android:layout_height="100dp"
+        android:text="Objetos"
+        android:background="@drawable/btn_cuadrado"
+        android:backgroundTint="#aadf07"/>
+    </LinearLayout>
+</LinearLayout>
